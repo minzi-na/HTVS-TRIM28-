@@ -1,0 +1,53 @@
+# === 대용량 데이터 / 실험 산출물 (GitHub에 올리지 않음) ===
+
+# 압축 아카이브
+*.tar.gz
+*.tar
+*.zip
+*.gz
+
+# AutoDock grid map / 도킹 입출력
+*.map
+*.map.fld
+*.maps.fld
+*.maps.xyz
+*.fld
+*.xyz
+*.glg
+*.gpf
+*.dlg
+*.pdbqt
+*.pqr
+
+# 구조 / 리간드 파일
+*.pdb
+*.sdf
+*.mol2
+*.smi
+
+# 결과/중간 산출물
+*.csv
+*.dat
+*.log
+*.out
+output/
+results/
+result*/
+log/
+new_sdf/
+new_mol2/
+new_pdb/
+slurm_job_files/
+
+# 잡 파일
+job_file*
+lig_list*
+task_file*
+
+# 파이썬 캐시
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
